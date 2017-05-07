@@ -1,0 +1,1 @@
+[Phòng khám đa khoa Đại Đông](http://phongkhamdaidong.vn/chi-phi-chua-benh-liet-duong-gia-bao-nhieu-tien-2017-24.html) là địa chỉ phòng khám uy tín số 1 tại TPHCM, Được sở y tế ký giấy phép hoạt động về khám và điều trị bệnh nam khoa, bệnh phụ khoa và một số bệnh xã hội..
